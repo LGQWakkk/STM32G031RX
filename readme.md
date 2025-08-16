@@ -1,0 +1,74 @@
+## STM32G031-RX 集成高频头/接收机
+
+### INFO
+
+- 射频芯片：SI24R1 (G01系列模块)
+- 传输距离：支持板载PCB天线和外接IPEX天线的模块，根据模块的不同传输距离从150m-2000m不等
+- 引出SWD调试接口
+- 支持2路ADC采集
+- 支持3路GPIO 其中2个连接到LED
+- 支持8通道RF输出(PWM or DSHOT)
+- 2路UART 支持CRSF SBUS协议 (G031自带硬件反相器)
+
+### PINOUT
+
+**可拓展GPIO**
+
+GPIO1-PB8
+
+GPIO2-PC14
+
+GPIO3-PC15
+
+其中LED连接到GPIO2和GPIO3
+
+**PWM通道输出**
+
+PWM1-PA0-TIM2-CH1
+
+PWM2-PB3-TIM2-CH2
+
+PWM3-PC6-TIM2-CH3
+
+PWM4-PA3-TIM2-CH4
+
+PWM5-PB4-TIM3-CH1
+
+PWM6-PB5-TIM3-CH2
+
+PWM7-PB0-TIM3-CH3
+
+PWM8-PB1-TIM3-CH4
+
+注意同一个定时器的引脚只能使用相同方式输出(PWM DSHOT)
+
+**ADC通道输入**
+
+ADC1-PA5
+
+ADC2-PA6
+
+**UART串行接口**
+
+UART1-TX-PB6
+
+UART1-RX-PB7
+
+UART2-TX-PA2
+
+UART2-RX-PA15
+
+**G01 SPI 2.4G无线模块**
+
+G01-CS-PA4
+
+G01-SCK-PA1
+
+G01-MISO-PA11
+
+G01-MOSI-PA12
+
+G01-CE-PA7
+
+G01-IRQ-PA8
+
